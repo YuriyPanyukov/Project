@@ -25,6 +25,8 @@
 
 ## Модель данных (ER-диаграмма)(4)
 <img width="1408" height="768" alt="download" src="https://github.com/user-attachments/assets/3d6d9710-f477-48fb-897e-38412ee48986" />
+<img width="1600" height="960" alt="image" src="https://github.com/user-attachments/assets/d9d3dd99-db01-4ef2-b23a-52054ea78d72" />
+
 
 
 ## Макеты интерфейса (5)
