@@ -24,13 +24,13 @@
 #### Инициализация БД: при первом запуске приложение само создаёт таблицы из встроенного SQL-скрипта.
 
 ## Модель данных (ER-диаграмма)(4)
-<img width="1408" height="768" alt="download" src="https://github.com/user-attachments/assets/3d6d9710-f477-48fb-897e-38412ee48986" />
 <img width="1600" height="960" alt="image" src="https://github.com/user-attachments/assets/d9d3dd99-db01-4ef2-b23a-52054ea78d72" />
 
 
 
 ## Макеты интерфейса (5)
-<img width="1408" height="768" alt="download" src="https://github.com/user-attachments/assets/2bc800a6-b40c-4669-88ef-eef945710162" />
+<img width="1600" height="960" alt="image" src="https://github.com/user-attachments/assets/0582da8e-3cfb-4899-a14a-2e6963db4322" />
+
 
 
 ## Сценарии использования (Use Cases)(6)
